@@ -1,0 +1,12 @@
+NAME                     READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/lw-web   1/1     1            1           22s
+
+NAME                          READY   STATUS    RESTARTS   AGE
+pod/lw-web-64db8dcc7c-sfqz9   1/1     Running   0          22s
+
+NAME             TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+service/lw-web   ClusterIP   10.96.16.212   <none>        80/TCP    22s
+NAME                      READY   STATUS    RESTARTS   AGE   LABELS
+lw-web-64db8dcc7c-sfqz9   1/1     Running   0          22s   app=lw-web,pod-template-hash=64db8dcc7c
+NAME           ADDRESSTYPE   PORTS   ENDPOINTS    AGE
+lw-web-cbs2k   IPv4          80      10.244.0.5   22s
