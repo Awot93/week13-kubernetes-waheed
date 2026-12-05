@@ -1,0 +1,53 @@
+=== PODS AND LABELS ===
+NAME                      READY   STATUS    RESTARTS      AGE     LABELS
+lw-client                 1/1     Running   0             4m19s   run=lw-client
+lw-web-64db8dcc7c-sfqz9   1/1     Running   1 (24m ago)   36m     app=lw-web,pod-template-hash=64db8dcc7c
+lw-web-64db8dcc7c-wjhpd   1/1     Running   0             13m     app=lw-web,pod-template-hash=64db8dcc7c
+
+=== SERVICE DESCRIBE ===
+Name:                     lw-web
+Namespace:                lw-week13
+Labels:                   <none>
+Annotations:              <none>
+Selector:                 app=wrong-label
+Type:                     ClusterIP
+IP Family Policy:         SingleStack
+IP Families:              IPv4
+IP:                       10.96.16.212
+IPs:                      10.96.16.212
+Port:                     <unset>  80/TCP
+TargetPort:               80/TCP
+Endpoints:                
+Session Affinity:         None
+Internal Traffic Policy:  Cluster
+Events:                   <none>
+
+=== ENDPOINTSLICE ===
+apiVersion: v1
+items:
+- addressType: IPv4
+  apiVersion: discovery.k8s.io/v1
+  endpoints: null
+  kind: EndpointSlice
+  metadata:
+    creationTimestamp: "2026-12-05T22:31:55Z"
+    generateName: lw-web-
+    generation: 7
+    labels:
+      endpointslice.kubernetes.io/managed-by: endpointslice-controller.k8s.io
+      kubernetes.io/service-name: lw-web
+    name: lw-web-cbs2k
+    namespace: lw-week13
+    ownerReferences:
+    - apiVersion: v1
+      blockOwnerDeletion: true
+      controller: true
+      kind: Service
+      name: lw-web
+      uid: 5e1a786e-6cac-4d87-b668-2b4a55214a3f
+    resourceVersion: "3898"
+    uid: 2efdc991-4d7f-4d8f-9687-a54effdfe7f0
+  ports: null
+kind: List
+metadata:
+  resourceVersion: ""
