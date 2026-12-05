@@ -5,3 +5,5 @@ lw-web-64db8dcc7c-sfqz9   1/1     Running   1 (11m ago)   23m   10.244.0.3   lw-
 lw-web-64db8dcc7c-wjhpd   1/1     Running   0             6s    10.244.0.6   lw-week13-control-plane   <none>           <none>
 NAME     READY   UP-TO-DATE   AVAILABLE   AGE
 lw-web   2/2     2            2           25m
+NAME     READY   UP-TO-DATE   AVAILABLE   AGE
+lw-web   2/2     2            2           29m
